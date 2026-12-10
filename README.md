@@ -5,6 +5,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23652980.svg)](https://doi.org/10.5281/zenodo.23652980) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47101239846-78f3d7d3/](certificates/kernel-certificate-run47101239846-78f3d7d3/) holds the unmodified CI artifact from [run 47101239846](https://github.com/BenFrohman/TateConjecture/actions/runs/47101239846) on commit `78f3d7d3` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.34.0`
+- `Build completed successfully (3 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 5 theorems in 1 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 1 of 1 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43955669267) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `b5c22b3`, `leanprover/lean4:v4.34.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **5 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 1 of 1 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/TateConjecture/actions/runs/43938022231)).
